@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-  <img src="assets/logo.svg" width="88" alt="AI Cloud Native 로고: 윗면에 AI 반도체 칩이 박힌 컨테이너. AI 반도체를 컨테이너로 다루는 클라우드 네이티브 SW 스택을 뜻함">
-</picture>
-
 # AI반도체 특화 클라우드 네이티브 SW 스택 및 모델 허브 기술 개발
 
 **AI Accelerator–Optimized Cloud-Native Software Stack and Model Hub Initiative**
