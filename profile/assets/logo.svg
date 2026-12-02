@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="AI Cloud Native 로고">
+<path d="M60 14L100 37L60 60L20 37Z" fill="#0F1C2E"/>
+<path d="M20 37L60 60V106L20 83Z" fill="#12A59B"/>
+<path d="M60 60L100 37V83L60 106Z" fill="#1F5FD6"/>
+<path d="M60 26.6L78 37L60 47.4L42 37Z" fill="#F2A93B"/>
+<path d="M30 49V83M40 54.5V88.5M50 60V94M70 60V94M80 54.5V88.5M90 49V83" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+</svg>
